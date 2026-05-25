@@ -1,0 +1,288 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+}
+
+
+/* =========================
+   HEADER Y NAVBAR
+========================= */
+
+header{
+    background-color: #8B0000;
+    padding: 20px 8%;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2{
+    color: white;
+    font-size: 28px;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    color: #ffd700;
+}
+
+.btn-login{
+    background-color: #ffd700;
+    color: black !important;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   BANNER PRINCIPAL
+========================= */
+
+.banner{
+    height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.contenido-banner{
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.contenido-banner h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.contenido-banner p{
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.btn-banner{
+    background-color: #ffd700;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-banner:hover{
+    background-color: white;
+}
+
+
+/* =========================
+   SECCIÓN PLATOS
+========================= */
+
+.contenedor{
+    width: 90%;
+    margin: 80px auto;
+}
+
+.titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h2{
+    font-size: 40px;
+    color: #8B0000;
+}
+
+.platos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+
+/* =========================
+   CARDS DE PLATOS
+========================= */
+
+.card{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    min-height: 380px;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+
+/* =========================
+   IMÁGENES DE LAS CARDS
+========================= */
+
+.card img{
+    width: 100%;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card h3{
+    padding: 15px;
+    color: #8B0000;
+}
+
+.card p{
+    padding: 0 15px 20px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================
+   BANNER MENÚ
+========================= */
+
+.banner-menu{
+    height: 60vh;
+    background-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-container{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+    width: 400px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.login-box h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8B0000;
+}
+
+.input-group{
+    margin-bottom: 20px;
+}
+
+.input-group label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-login-form{
+    width: 100%;
+    padding: 12px;
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login-form:hover{
+    background-color: #a50000;
+}
+
+.volver{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.volver a{
+    text-decoration: none;
+    color: #8B0000;
+    font-weight: bold;
+}
+

@@ -1,0 +1,475 @@
+/* =========================
+   RESET GENERAL
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #f1f5f9;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-container{
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    width: 280px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.82),
+        rgba(0,0,0,0.92)
+    ),
+    url('../img/bg-sidebar.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-shadow: 5px 0px 20px rgba(0,0,0,0.15);
+
+    backdrop-filter: blur(8px);
+
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+/* =========================
+   TOP SIDEBAR
+========================= */
+
+.sidebar-top{
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.sidebar-top img{
+    width: 95px;
+    height: 95px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    margin-bottom: 18px;
+
+    border: 4px solid #ffd700;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.sidebar-top h2{
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+    line-height: 1.3;
+}
+
+.sidebar-top p{
+    color: #cccccc;
+    font-size: 14px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu{
+    list-style: none;
+}
+
+.menu li{
+    margin-bottom: 14px;
+}
+
+.menu li a{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: white;
+    text-decoration: none;
+
+    padding: 15px 18px;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.menu li a i{
+    font-size: 17px;
+}
+
+.menu li a:hover,
+.menu li a.active{
+    background-color: rgba(255,255,255,0.12);
+
+    transform: translateX(5px);
+}
+
+/* =========================
+   FOOTER SIDEBAR
+========================= */
+
+.admin-box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    background-color: rgba(255,255,255,0.08);
+
+    border-radius: 16px;
+}
+
+.admin-box i{
+    font-size: 34px;
+    color: #ffd700;
+}
+
+.admin-box h4{
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+
+.admin-box p{
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* =========================
+   BOTON LOGOUT
+========================= */
+
+.btn-logout{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    background-color: #ffd700;
+    color: black;
+
+    text-align: center;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover{
+    background-color: white;
+
+    transform: translateY(-3px);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content{
+    flex: 1;
+    padding: 40px;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar{
+    margin-bottom: 40px;
+}
+
+.topbar div{
+    max-width: 700px;
+}
+
+.topbar h1{
+    font-size: 40px;
+    font-weight: 700;
+
+    color: #1f1f1f;
+
+    line-height: 1.2;
+
+    margin-bottom: 10px;
+}
+
+.topbar p{
+    font-size: 17px;
+
+    color: #6b7280;
+
+    line-height: 1.6;
+
+    font-weight: 400;
+}
+
+/* =========================
+   GRID DASHBOARD
+========================= */
+
+.dashboard-grid{
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+
+    gap: 25px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.dashboard-card{
+    position: relative;
+
+    height: 260px;
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+
+    transition: all 0.3s ease;
+
+    cursor: pointer;
+}
+
+.dashboard-card:hover{
+    transform: translateY(-6px);
+}
+
+.dashboard-card img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* =========================
+   EFECTO PREMIUM
+========================= */
+
+.dashboard-card::after{
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 24px;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.overlay{
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        rgba(0,0,0,0.20),
+        rgba(0,0,0,0.78)
+    );
+}
+
+/* =========================
+   CONTENIDO TARJETAS
+========================= */
+
+.contenido-card{
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    text-align: left;
+
+    color: white;
+
+    z-index: 10;
+
+    padding: 35px;
+}
+
+.contenido-card h2{
+    font-size: 34px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+    line-height: 1.2;
+}
+
+.contenido-card p{
+    font-size: 17px;
+
+    font-weight: 400;
+
+    margin-bottom: 24px;
+
+    color: rgba(255,255,255,0.92);
+}
+
+/* =========================
+   BOTONES TARJETAS
+========================= */
+
+.contenido-card a{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    align-self: center;
+
+    background-color: #ffd700;
+    color: black;
+
+    text-decoration: none;
+
+    padding: 14px 34px;
+
+    border-radius: 50px;
+
+    font-weight: 700;
+
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+.contenido-card a:hover{
+    background-color: white;
+
+    transform: scale(1.04);
+}
+
+/* =========================
+   CARD VENTAS GRANDE
+========================= */
+
+.card-ventas{
+    grid-column: 1 / -1;
+
+    height: 240px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 992px){
+
+    .dashboard-container{
+        flex-direction: column;
+    }
+
+    .sidebar{
+        width: 100%;
+    }
+
+    .topbar h1{
+        font-size: 34px;
+    }
+
+    .topbar p{
+        font-size: 16px;
+    }
+
+    .card-ventas{
+        grid-column: span 1;
+    }
+}
+
+@media(max-width: 600px){
+
+    .main-content{
+        padding: 22px;
+    }
+
+    .dashboard-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .contenido-card{
+        padding: 28px;
+    }
+
+    .contenido-card h2{
+        font-size: 28px;
+    }
+
+    .contenido-card p{
+        font-size: 16px;
+    }
+
+    .topbar h1{
+        font-size: 28px;
+    }
+
+    .topbar p{
+        font-size: 15px;
+    }
+}
